@@ -1,6 +1,6 @@
 Welcome to the Monitor2G4 wiki!
 
-It is supposed to be a cheap spectrum analyzer in the range 2360 - 2500 MHz with 1 MHz resolution, but can detect any power in the BW of 1 MHz. The freq.sweep takes ~24ms for 100Mhz, so you can miss short signals <240us. Fortunately the frequency range can be limited for faster sweep.
+It is supposed to be a cheap spectrum analyzer in the range 2360 - 2500 MHz with 1 MHz resolution, but can detect any power in the BW of 1 MHz. The freq.sweep takes ~24ms for 100Mhz, so you can miss short signals <240us. Fortunately the frequency range can be limited for faster sweep. The scan-duration (power-integration) can be set from 0.5 sec to 10 sec. 
 
 The device is based on nice-nano_v2 board with nRF52840 and USB cdc_acm serial interface.
 The data can be seen in any serial terminal on Windows/Linux/Android and likely iOS.
