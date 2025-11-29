@@ -19,3 +19,8 @@ The monitor can detect and indicates any rf-power in the given frequency span, l
 
 ## Waterfall(heatmap) and pseudo-"MQTT" data (no TCP, but input to other chip or Raspi)
 <img width="1052" height="609" alt="Screenshot from 2025-11-29 10-09-40" src="https://github.com/user-attachments/assets/6f659b7c-42e4-4165-beac-3874bf231db3" />
+
+## Low Range Spectrum Diagram
+<img width="952" height="545" alt="Screenshot from 2025-11-29 10-50-36" src="https://github.com/user-attachments/assets/05e356b7-fef0-4540-9709-c5b4f4916dbe" />
+
+
