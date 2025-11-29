@@ -10,7 +10,7 @@ The monitor can detect and indicates any rf-power in the given frequency span, l
 - propriatory 2.4GHz communication (drohnes, rc-toys)
 - Microwave-oven (detect through walls that meal is ready)
 - IoT-radios (zigbee, iee802.15.4, Bluetooth, BLE
-- 4G/5G band n40 and n41 signals
+- 3GPP 4G/5G band n40 and n41 signals
 - old Hoymiles 2G4 HM800
 - Wifi/WLAN etc.
 
