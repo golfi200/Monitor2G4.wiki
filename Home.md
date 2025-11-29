@@ -1,8 +1,11 @@
 Welcome to the Monitor2G4 wiki!
 
+It is supposed to be a cheap spectrum analyzer in the range 2360 - 2500 MHz with 1 MHz resolution, but can detect any power in the BW of 1 MHz. The freq.sweep takes ~24ms for 100Mhz, so you can miss short signals <240us. Fortunately the frequency range can be limited for faster sweep.
+
 The device is based on nice-nano_v2 board with nRF52840 and USB cdc_acm serial interface.
 The data can be seen in any serial terminal on Windows/Linux/Android and likely iOS.
-The frequency range of the monitor is low: 2360 - 2460MHz and default: 24400 - 2500MHz. In each range the frequency span can be limited for faster sweep.
+Simple commands are used to control the monitor. 
+
 The monitor can detect and indicates any rf-power in the given frequency span, like: 
 - propriatory 2.4GHz communication (drohnes, rc-toys)
 - Microwave-oven (detect through walls that meal is ready)
