@@ -1,5 +1,15 @@
 Welcome to the Monitor2G4 wiki!
 
+The device is based on nice-nano_v2 board with nRF52840 and USB cdc_acm serial interface.
+The data can be seen in any serial terminal on Windows/Linux/Android and likely iOS.
+The frequency range of the monitor is low: 2360 - 2460MHz and default: 24400 - 2500MHz. In each range the frequency span can be limited for faster sweep.
+The monitor can detect and indicates any rf-power in the given frequency span, like: 
+- propriatory 2.4GHz communication
+. Microwave-oven
+- IoT-radios (zigbee, iee802.15.4, Bluetooth, BLE
+- 4G/5G band n40 and n41 signals
+- old Hoymiles 2G4 HM800 etc.
+
 ## Spectrum Diagram
 <img width="979" height="599" alt="Screenshot from 2025-11-29 10-07-36" src="https://github.com/user-attachments/assets/b181e9d8-f204-47f2-a47a-34e551e35c51" />
 
