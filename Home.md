@@ -4,7 +4,10 @@ It is supposed to be a cheap spectrum analyzer (monitor) in the range 2360 - 250
 
 The device is based on nice-nano_v2 board with nRF52840 and USB cdc_acm serial interface.
 The data can be seen in any serial terminal on Windows/Linux/Android and likely iOS or the json data can be easily evaluated further.
-Simple commands are used to control the monitor to switch modes, limit the freq.range, etc. 
+Simple commands are used to control the monitor to switch modes, limit the freq.range, etc.
+
+![SuperMini_nrf52820_pinout](https://github.com/user-attachments/assets/f19d8fb0-ea66-4802-8a12-788969179ec8)
+
 
 The monitor can detect and indicates any rf-power in the given frequency span, like: 
 - propriatory 2.4GHz communication (drohnes, rc-toys)
