@@ -32,9 +32,8 @@ Example screen shots:
 ## JSON mode(input to other chip or Raspi)
 <img width="945" height="408" alt="Screenshot from 2025-11-30 20-53-05" src="https://github.com/user-attachments/assets/f9825959-ff08-4ad6-855c-81023ca90367" />
 
-
 ### Python GUI for the JSON-data on PC
-<img width="1220" height="794" alt="Screenshot from 2025-11-30 20-55-47" src="https://github.com/user-attachments/assets/90df9b32-b265-4207-a65b-b83a3553a074" />
+<img width="1220" height="794" alt="Screenshot from 2025-12-03 18-01-31" src="https://github.com/user-attachments/assets/77b1fde7-c21f-48c3-b6d9-8e1821db5e15" />
 
 
 
