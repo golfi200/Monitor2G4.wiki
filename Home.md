@@ -2,7 +2,7 @@ Welcome to the Monitor2G4 wiki!
 
 It is supposed to be a cheap spectrum analyzer (monitor) in the range 2360 - 2500 MHz with 1 MHz resolution and can detect any power in the BW of 1 MHz. The freq.sweep takes ~24ms for 100Mhz, so you can miss short signals <240us. Fortunately the frequency range can be limited for faster sweep. The scan-duration (power-integration) can be set from 0.25 sec to 10 sec. 
 
-The HW is based on boards like "nice-nano_v2" or "SuperMini nRF52840" with USB cdc_acm serial interface and preloaded FW "Power Scanner 2.4 GHz". The serial data can be seen in any serial terminal on Windows/Linux/Android and iOS. The default view is a Spektrum-view in ASCII mode, but can be configured to JSON-mode for further usage, as for example a python GUI.
+The HW is based on boards like "nice-nano_v2" or "SuperMini nRF52840" with USB cdc_acm serial interface and embedded SW "Power Scanner 2.4 GHz". The serial data can be seen in any serial terminal on Windows/Linux/Android and iOS. The default view is a Spektrum-view in ASCII mode, but can be configured to JSON-mode for further usage, as for example a python GUI.
 Simple commands are used to control the monitor to switch modes, limit the freq.range, etc.
 
 ![SuperMini_nrf52820_pinout](https://github.com/user-attachments/assets/f19d8fb0-ea66-4802-8a12-788969179ec8)
